@@ -1,0 +1,58 @@
+{
+  "source": "RCSB Protein Data Bank",
+  "pdb_id": "3I40",
+  "title": "Human insulin",
+  "organism": "Homo sapiens",
+  "expression_system": "Escherichia coli",
+  "experimental_method": "X-ray diffraction",
+  "resolution_angstrom": 1.85,
+  "chains": {
+    "A": {
+      "name": "Insulin A chain",
+      "length": 21,
+      "sequence_as_deposited": "GIVEQCCTSICSLYQLENYCN"
+    },
+    "B": {
+      "name": "Insulin B chain",
+      "length": 30,
+      "sequence_as_deposited": "FVNQHLCGSHLVEALYLVCGERGFFYTPKA",
+      "sequence_note": "PDB records a sequence conflict at B-chain residue 30: deposited ALA versus reference THR (SEQADV / REMARK 999)."
+    }
+  },
+  "disulfide_bonds": [
+    {
+      "chain_1": "A",
+      "residue_1": 6,
+      "chain_2": "A",
+      "residue_2": 11,
+      "type": "intrachain"
+    },
+    {
+      "chain_1": "A",
+      "residue_1": 7,
+      "chain_2": "B",
+      "residue_2": 7,
+      "type": "interchain"
+    },
+    {
+      "chain_1": "A",
+      "residue_1": 20,
+      "chain_2": "B",
+      "residue_2": 19,
+      "type": "interchain"
+    }
+  ],
+  "coordinate_file": "https://files.rcsb.org/download/3I40.pdb",
+  "entry_url": "https://www.rcsb.org/structure/3I40",
+  "doi": "10.2210/pdb3I40/pdb",
+  "integration_status": "Reference metadata only. Atomic coordinates are not yet bundled or rendered by this alpha build.",
+  "sequence_caveat": {
+    "chain": "B",
+    "residue": 30,
+    "modeled_residue": "ALA",
+    "reference_residue": "THR",
+    "note": "wwPDB validation report flags a sequence discrepancy; PDB remark says it may be an artifact."
+  },
+  "atomic_coordinates_rendered_in_this_build": "coarse-grained backbone and disulfide anchor coordinates only",
+  "molecular_visualization": "C-alpha backbone trace plus six cysteine S-gamma coordinates; not a full all-atom model"
+}
