@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050a14">
+<title>INSULIN — The Molecule That Connects Life</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="universe" aria-label="Interactive three-dimensional scientific museum"></canvas>
+<div class="grain"></div><div class="vignette"></div>
+<header class="topbar"><a class="brand" href="#atrium"><span class="brand-mark">I</span><span>INSULIN<small>THE MOLECULE THAT CONNECTS LIFE</small></span></a><div class="top-meta"><span class="live-dot"></span> SCIENTIFIC MUSEUM <span class="sep">/</span> ENGINEERING ALPHA · BUILD 03</div><div class="top-actions"><button id="journalBtn" class="icon-btn" title="Discovery journal">JOURNAL <b id="journalCount">0</b></button><button id="presentBtn" class="icon-btn">PRESENTER MODE</button><button id="soundBtn" class="icon-btn">AMBIENCE OFF</button><button id="narrateBtn" class="icon-btn">NARRATE</button></div></header>
+<main id="ui">
+<section class="hero" id="hero"><div class="eyebrow"><span>01 — AN INTERACTIVE SCIENTIFIC EXPERIENCE</span><span class="line"></span><span>HUMAN BIOLOGY / MOLECULAR SCIENCE</span></div><h1>THE MOLECULE<br>THAT <em>CONNECTS</em> LIFE.</h1><p class="hero-copy">A journey from the pancreatic beta cell to the molecular language of metabolism.</p><button id="enterBtn" class="primary-btn">ENTER THE BIOLOGICAL UNIVERSE <span>↗</span></button><div class="hero-foot"><span>01 / 06 WORLDS</span><span>DRAG TO ORBIT · SCROLL TO ZOOM</span><span>BUILT FOR DISCOVERY</span></div></section>
+<section class="side-panel" id="sidePanel"><div class="panel-top"><span class="eyebrow" id="panelIndex">WORLD 01 / 06</span><button id="closePanel" class="close">×</button></div><div class="panel-kicker" id="panelKicker">THE ORIGIN</div><h2 id="panelTitle">Where the signal begins.</h2><p id="panelLead"></p><div class="tabs"><button class="tab active" data-tab="discover">DISCOVER</button><button class="tab" data-tab="experience">EXPERIENCE</button><button class="tab" data-tab="understand">UNDERSTAND</button><button class="tab" data-tab="simulate">SIMULATE</button></div><div id="panelContent" class="panel-content"></div><div class="panel-bottom"><button id="journalAdd" class="secondary-btn">＋ ADD TO JOURNAL</button><button id="nextHall" class="text-btn">NEXT WORLD →</button></div></section>
+<section class="journal" id="journal"><div class="panel-top"><span class="eyebrow">FIELD NOTES / YOUR DISCOVERIES</span><button id="closeJournal" class="close">×</button></div><h2>Discovery journal</h2><p class="muted">Concepts you have chosen to keep during your visit.</p><div id="journalItems"></div><button id="clearJournal" class="text-btn">CLEAR JOURNAL</button></section>
+<div class="hud" id="hud"><div><span class="hud-label">CURRENT LOCATION</span><strong id="locationName">CENTRAL ATRIUM</strong></div><div class="hud-center"><span class="hud-label">NAVIGATION</span><strong>DRAG TO ORBIT <i>·</i> SCROLL TO ZOOM</strong></div><div class="hud-right"><span class="hud-label">WORLDS EXPLORED</span><strong id="exploredCount">00 / 06</strong></div></div>
+<div class="world-list" id="worldList"></div><div class="hint" id="hint">SELECT A GLOWING PORTAL TO EXPLORE A WORLD</div>
+</main>
+<div id="toast" class="toast" role="status"></div>
+<script src="src/app.js"></script>
+</body></html>
